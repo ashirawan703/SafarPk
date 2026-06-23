@@ -1,0 +1,15 @@
+@keyframes slideUp {
+  from {
+    transform: translateY(-30px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes fillArc0{from{stroke-dasharray:0 175.9}to{stroke-dasharray:140.7 175.9}}
+@keyframes fillArc1{from{stroke-dasharray:0 175.9}to{stroke-dasharray:114.3 175.9}}
+@keyframes fillArc2{from{stroke-dasharray:0 175.9}to{stroke-dasharray:70.4 175.9}}
+@keyframes fillArc3{from{stroke-dasharray:0 175.9}to{stroke-dasharray:172.4 175.9}}
